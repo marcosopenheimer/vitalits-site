@@ -1,0 +1,12 @@
+{
+  "name": "Vitalis",
+  "short_name": "Vitalis",
+  "icons": [
+    {"src": "assets/img/favicon.png", "sizes": "64x64", "type": "image/png"},
+    {"src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any maskable"}
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#F2A94B",
+  "background_color": "#F5DDAF"
+}
